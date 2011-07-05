@@ -2,14 +2,16 @@
 
 - Court: supreme-court-appellate
 - Decided: 2011-07-06
-- Details: Seeking order that the first appeal be heard and action be remitted to the Magistrate’s Court for re-hearing
-- Source: <https://www.ago.gov.to/cms/judgements/supreme-court-appellate/category/109-am-2013.html?download=927:anz-bank-ors-v-taumoepenu-unreported-supreme-court-of-tonga-am-19-11-6-july-2011-scott-cj>
+- Details: Statement of claim – no reasons given for award – injury to feelings not recognized by common law as a cause of action or a ground for awarding damages – judgment set aside – re-hearing in a different magistrate
+- Source: <https://www.ago.gov.to/cms/judgements/supreme-court-appellate/category/111-am-2011.html?download=764:anz-bank-ors-v-taumoepenu-unreported-supreme-court-of-tonga-am-19-11-6-july-2011-scott-cj>
 
 ---
 
-..
+/Z
+'!vj~;/!>
 IN THE SUPREME COURT OF TONGA
 APPELLATE JURISDICTION
+~(~· ft.;1~
 NUKU'ALOFA REGISTRY
 CIVIL APPEAL NO.AM 19 of 2011
 BETWEEN:
@@ -28,7 +30,7 @@ Appellants
 Respondent
 1.
 The Respondent filed a statement of claim in the Magistrates' Court on
-about 11 August 2010.
+about 11 August 201 0.
 He claimed that when he went to cash 3
 cheques at the Appellant bank the bank refused to complete the
 transaction which caused him "lost face anguish and unhappy". "The
@@ -51,8 +53,8 @@ that the Respondent gave evidence on oath. At the conclusion of the
 evidence Mr Piukala addressed the Court. He said:
 "The sad part about the respondents and the appellant is that the
 respondents or ANZ Bank was so careless to make sure they treat
-their customers the right way .. . the [Piaintiffj lost his face and was
-so embarrassed [because ofj the wrong leading that happened and
+their customers the right way ... the [Plaintiff] lost his face and was
+so embarrassed [because of] the wrong leading that happened and
 the wrong decision that was given".
 5.
 The (entire) judgment dated 11 October 2000 reads as follows:
@@ -67,15 +69,15 @@ days required by Section 75(1 ).
 Apparently the magistrate took the
 view that the requirements of Section 77 had not been satisfied.
 7.
-A second appeal (the present appeal) was filed directly with the
-Supreme Court on 22 March 2011 . The Appellants seek an order that
+A second appeal (the present appeal!) was filed directly with the
+Supreme Court on 22 March 2011. The Appellants seek an order that
 the first appeal be heard and that the action be remitted to the
 Magistrates' Court for re-hearing.
 
 8.
 Section 81 of the Magistrates' Courts Act reads as follows:
 "No decision of a magistrate shall be reversed or varied for any
-defect in form therein or in any of the proceedings before the
+defect in fo.rm therein or in any of the proceedings before the
 magistrate but every appeal shall be decided on its merits only."
 9.
 In my opm1on there are two fundamental difficulties about the
@@ -90,12 +92,9 @@ there is a question of law involved at all. (see Bell-Booth v Bell-Booth
 claim was injury to his feelings, the common law does not recognize
 such an injury as a cause of action or a ground for awarding damages
 (see Addis v Gramophone Company Limited [1909] AC 488 H.L.)
-11 . These difficulties are reason alone to set aside the judgment and to
+11. These difficulties are reason alone to set aside the judgment and to
 remit the action to the Magistrates' Court for re-hearing before a
 different magistrate.
 DATED: 6 July 2011.
-..,
-_)
-. '""-.
 M.D. Scott
 · CHIEF JUSTICE

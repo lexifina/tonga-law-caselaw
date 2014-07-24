@@ -2,183 +2,78 @@
 
 - Court: supreme-court-civil
 - Decided: 2014-07-25
-- Details: Decision - contract – statement of claim – order for vacant possession of the TNC
-- Source: <https://www.ago.gov.to/cms/judgements/supreme-court-civil/category/50-cv-2014.html?download=1002:unuaki-o-tonga-royal-university-of-technology-ors-v-kingdom-of-tonga-ors-unreported-supreme-court-of-tonga-cv-87-13-and-cv-88-13-25-july-2014-cj>
+- Details: Addendum to decision – result reached in decision of 25 July is re-affirmed
+- Source: <https://www.ago.gov.to/cms/judgements/supreme-court-civil/category/50-cv-2014.html?download=1003:unuaki-o-tonga-royal-university-of-technology-ors-v-kingdom-of-tonga-ors-unreported-supreme-court-of-tonga-cv-87-13-and-cv-88-13-25-july-2014-cj>
 
 ---
 
-IH l Ht:: SUPR.EI\"1E COUR'f 01'; TO t~GA
-Cl\lll JURJSO[CT[ON
-NUKU>ALOFA REGrSTRY
-Su.~ .. ~-~
+IN THE SUPREME COURT OF TONGA
+CIVIL JURISDICTION
+NUI{U' ALOFA REGISTRY
+~(J!~s-h1
 ~
-CV 87 of 2013
-CV 88 of 2013
-BETVVEEN:
-1. 'UNUAKI '0 TONGA ROYAL UNIVERSITY OF
+"<,;of 201~tf/ot'/''~'
+CV 88 of 201 :;;
+·--------------------------------------~--~~~
+BETWEEN:
+1.
+'UNUAKI '0 TONGA ROYAL UNIVERSITY OF
+AND
+AND
+AND
 TECHNOLOGY
-2. 'ETUATE LAVULAVU
-AND
-KINGDOM OF TONGA
-AND
-KINGDOM OF TONGA
-AND
+2.
 'ETUATE LAVULAVU
+KINGDOM OF TONGA
+KINGDOM OF TONGA
+'ETUATE LAVULAVU
+ADDENDUM TO DECISION
 Plaintiffs
 Defendant
 Plaintiff
 Defendant
-0 . Pouono for the Plaintiffs in CV 87/13 and Defendant in CV 88/13
-A. Kefu S.C (Ag. Attorney General) for the Plaintiffs in CV 88/13 and
-Defendant in CV87/13
-DECISION
-[ 1]
-On 19 December 2008 a tenancy agreement was entered into
-between the Ministry of Tourism and the University. The agreement
-allowed the University to move into occupation of those substantial
-premises known as the Tonga National Centre (the TNC) for a period
-of 5 years. Clause 1.2 of the agreement provided that it could be
-renewed for a further period "upon mutual agreement of the parties".
-1
+[1]
+The hearing of the 25 February application which resulted in rny
+Decision of 25 July took place on 29 May.
+At the hearing I We~:;
+advised that the Tonga National Qualifications and Accreditation
+Board was to take a final decision on the University's application fc.r
+renewal of its registration on the following day. I was assured that I
+would be advised of the outcome as soon as it was known.
+[2] On 4 June, not having received the promised information I caused th:;
+Registrar to advise Mr Pouono that unless it was confirmed in writin [~
 
-'n dei2~;!~ ot 16''6,', a: u~e agree'l1i~ni wa.s to expi1·e en -. 8 D&cenib61.
-?Q"I·;
--
-'-" ·
-[2]
-On 25 February 2009 a second agreement was entered into, this time
-betvveen the Kingdom of Tonga and 'Etuate Lavulavu (who describes
-himself as the Chairman of the Board of Directors of the University).
-The second agreement, a Management Contract provided ifor the
-outsourcing of the management of the TNC to Mr. Lavulavu for a
-period of 5 years. Clause 3 (4) of the agreement provided that, with
-the agreement of the parties, its term might be extended. In default of
-renewal the agreement was to expire on 24 February 2014.
-[3]
-Clause 23 of the Management Contract reads as follows:
-"This contract including the Schedule thereto shall
-constitute the entire contract between the parties
-relating to its scope and supersedes and extinguishes
-any
-pnor
-drafts,
-contracts,
-undertakings,
-representations, warranties and arrangements of any
-nature whatsoever whether or not in writjng relating
-thereto".
-Obviously, the words "between the parties" should have been
-ins,erted after the word "whatsoever".
-[4]
-On 11 November 2013 the University and Mr. Lavulavu commenced
-proceedings against the Kingdom (CV 87 of 2013). Paragraph A of
-the prayer sought "an order restraining the defendant from
-terminating the tenancy agreement. .... dated 19 December 2008"
+by midday 4th June that renewal had been approved I would proc{~ccl
+on the basis that it had been refused.
+[3] On 19 June the TNQAB advised that at its meeting held on 12 June i l
+had been decided not to review the registration until certHiiJ
+requirements had been satisfied.
+[4] On 26 June a further brief hearing of the application tool< place ;.rl
+which a copy of the 19 June decision was produced. I then adjourned
+the matter to write my Decision.
+[5] My Decision was signed on 17 July for delivery on 25 July.
+[6] On 22 July I received a communication from Mr Pouono advising lll; II
+on 17 July the TNQAB had decided to approve the renewal of 11 tc
+registration for two years backdated to 30 May 2013.
+[7] As explained in paragraph 11 of my Decision of 25 July I did not find
+that either the University or Mr Lavulavu had any real prospect of
+retaining possession of the TNC. In those circumstances the balanc:o
+of convenience (which included the presence of the then unregiste1 cd
+University at the TNC) did not arise.
+For completeness however l
+considered where the balance lay.
+[8] The re-registration of the University clearly is a factor to be taken inlo
+account however in my opinion it does not affect the eventudl
+conclusion reached.
+In my opinion the re-registration does not
+strengthen the claim by the University or Mr Lavulavu to remain at ll ~~:~
+TNC and, while obviously reiHvant to the balance of conveniellC(;!,
 2
 
-'NI·· iiE' pa1 agra ph B sought an ere er "t·estraining ihe Defendant frorn
-entel"ing into, taking possession of and evicting the plaintiffs from
-the ... .. TNC". In the alternative, damages of $1 ,712,000 were sought.
-[5]
-In paragraph 13 of the Statement of Claim it was claimed that "The
-tenancy agreement was not terminated in accordance with its terms
-at the time the Management Agreement was signed". In paragraph
-21 it was pleaded that the Defendant had agreed to extend the term
-of the tenancy to a further 20 years. No copy of any agreement in
-writing to this effect was produced and the only evidence for the
-alleged agreement is contained in paragraph 57 of an affidavit filed
-by Mr. Lavulavu dated 19 November 2013. This evidence is, in my
-opinion, prima facie inadmissibh~ by virtue of section 79 of the
-Evidence Act. In paragraphs 54 to 68 of an affidavit filed by Sione
-Finau Moala Mafi on 4 December 2013 agreement to any extension
-was the subject of a detailed denial. The extension is also denied in
-the Statement of Defence.
-[6]
-On 18 November 2013 the Kingdom commenced proceedings (CV
-88/1 3) seeking payment of outstanding rent and interest thereon
-amounting to $158,400. In a Defence filed on 13 December, Mr.
-Lavulavu propounded an arbitration clause in the Management
-Agreement and also pleaded that oral representations had been
-received that rental payments would be suspended. With the expiry
-of the Management Agreement any arbitration clause would of
-course cease to have effect. The alleged oral representations in my
-view face the same difficulties as the alleged agreement to extend
-the tenancy referred to in the previous paragraph.
+does not have the effect of reversing my evaluation of where t:h;::11:
+balance lies.
+[9] The result reached in my Decision of 25 July is re-affirmed.
+-.,
+DATED: 25 July 2014
+CHIEF JUSTICE
 3
-
-[~:
-Or, .~5 Fel:rua1·y 2014 the present appilcation which, inter alia, seeks
-an order for vacant possession against the University and IVlr.
-Lavulavu was filed. It was filed in both actions 87 & 88 of 2013. The
-application relied on the evidenCEl already on file and advanced the
-following principal grounds:
-(i)
-The property has insufficient or no insurance cover and is
-a substantial asset at risk.
-(ii)
-There is no likelihood that the jury trial sought by Mr.
-Lavulavu could be heard until 2015.
-(iii)
-The Tenancy and Management agreements have both
-expired.
-(iv)
-The TNC is deteriorating; and
-(v)
-The University ceased to be an accredited provider of
-education following a decision of the Tonga National
-Qualifications and Accreditation Board on 12 June 2014.
-In all the circumstances it was submitted that the balance of
-convenience favored the application being granted.
-[8]
-Mr. Pouono who had only fairly recently received instructions did not
-dispute that the Tenancy and Management agreements had expired.
-He submitted, however, that since no action claiming possession had
-been filed, possession should be refused.
-[9]
-In Butcher v Poole Corporation [1942] 2 All ER 572,577 the Master of
-the Rolls explained that:
-4
-
-"~ lano'ord whc ~·s-ente:-s upon the tetTnination o1 a lease is
-merely exercising his own propt·ietary right and is not doing
-sornething which defeats or determines the interest of the
-lessee as is the case where a right of re-entry for breach of
-covenant is exercised".
-As has been seen, CV 87/13 was commenced before the expiry of
-the laase and sought orders that the Kingdom was not entitled to re-
-enter on the ground of breach of covenant. That action, in my view,
-has been largely superseded by the fact of the termination of the
-Tenancy and Management agreements by effluxion of time.
-[1 0] In American Cyanamid Co v Ethicon Ltd [1975] 1 All ER 504, 510
-Lord Diplock explained that:
-"It is no part of the Court's function at this stage of the litigation
-to try to resolve conflicts of evidence on affidavit as to the facts
-on which the claims of either party may ultimately depend nor
-to decide difficult questions of law which call for detailed
-argument and mature considerations". "So unless the material
-available to the Court at the hearing of the application for an
-interlocutory injunction fails to disclose that the Plaintiff has any
-real prospect of succeeding in his claim for a permanent
-injunction at the trial, the Court should go on to consider
-whether the balance of convenience lies in favor of granting or
-refusing the interlocutory relief that is sought".
-[11] Taking into account the material placed before me, I do not find that
-the University or Mr. Lavulavu have "any real prospect" of succeeding
-5
-
-i1~ tl--eil· clai1Y1 to 1·etain possession of t11e TNC. Strictly therefo1·e, the
-balance of convenience does not arise. For completeness however, ~
-have also considered where the balance lies. I accept that the TNC is
-not properly insured. I also accept that it is at risk. It is a very
-substantial aid funded government asset which if lost could not be
-replaced by Mr. Lavulavu. The University has lost its accreditation. In
-my opinion the only arguable dispute between the parties is purely
-financial and does not provide any basis for the retention by the
-University or Mr. Lavulavu of the TNC.
-There will be an order for vacant possession of the TNC in 28
-days from today.
-The costs of the application will be in the cause.
-DATED: 25 JULY 2014
-E. Takataka
-18/07/201 4
-6

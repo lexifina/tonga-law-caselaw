@@ -2,8 +2,8 @@
 
 - Court: supreme-court-civil
 - Decided: 2015-06-24
-- Details: Ruling
-- Source: <https://www.ago.gov.to/cms/judgements/supreme-court-civil/category/49-cv-2015.html?download=1125:attourney-general-v-vatikani-ors-unreported-supreme-court-of-tonga-cv-14-15-24-june-2015-paulesen-lcj>
+- Details: Decisions Application for committal of the respondents on the ground that they are guilty of contempt by scandalising the court
+- Source: <https://www.ago.gov.to/cms/judgements/supreme-court-civil/category/49-cv-2015.html?download=1126:attourney-general-v-vatikani-ors-unreported-supreme-court-of-tonga-cv-14-15-24-june-2015-paulesen-lcj>
 
 ---
 
@@ -16,17 +16,20 @@ AND:
 'OFA VATIKANI
 LAUCALA POHIVA
 KELE'A NEWSPAPER
-TO:
-Mr. 'A. Kefu SC for the applicant
----
+-# 1 .
+~~
+i
+o~(uf/t)­
 CV 14 of 2015
 Applicant
 First Respondent
 Second Respondent
 Third Respondent
-Dr. Harrison QC SC for the respondents
+TO:
+Mr. 'A. Kefu SC for the applicant /
 Hearing
 Ruling:
+Dr. Harrison QC SC for the 'fespondents
 5 June 2015
 24 June 2015
 RULING
@@ -35,9 +38,7 @@ This is an application for committal of the respondents on the ground
 that they are guilty of contempt by scandalising the Court.
 The
 1
-1:k
 
-\..__
 IN THE SUPREME COURT OF TONGA
 CIVIL JURISDICTION
 NUKU'ALOFA TONGA
@@ -51,13 +52,14 @@ Magistrate Mafi (the article). The article was published in the Tongan
 language but I have been provided with an English translation which
 appears later in this ruling.
 [3]
-The Kele'a is widely distributed in Tonga. It is also distributed in
+The Kele'a is widely distributed in Tonga.
+It is also distributed in
 some overseas countries. The first respondent is the Editor of the
 Kele'a and the second respondent is the Publisher of the Kele'a.
 [4]
 The affidavit filed in support of the application of James Bruce Lutui
 provides details of the hearing before Magistrate Mafi. Mr. Latui is a
-~
+'
 Crown Counsel and was the Prosecutor appearing at the hearing
 before Magistrate Mafi.
 [5]
@@ -70,7 +72,7 @@ summonses 29, 32-33/15 with (1) attempting to export prohibited
 goods, (2) attempting to export restricted goods and (3) possession of
 2
 
-INTHESUPREMECOURTOFTONGA
+IN THE SUPREME COURT OF TONGA
 CIVIL JURISDICTION
 NUKU'ALOFA TONGA
 CV 14 of 2015
@@ -79,13 +81,14 @@ to the charges and, after their Counsel made submissions on their
 behalf, they were sentenced by Magistrate Mafi.
 [6]
 Liu was sentenced as follows: (1) attempting to export prohibited
+/
 goods (summons 30/15) to a fine $1000 or one month imprisonment
 in default of payment, and (2) possession of sea cucumber during the
 closed season (summons 31/15) to be convicted and discharged.
 Tian was sentenced as follows: (1) attempting to export prohibited
 goods (summons 29/15) to a fine of $1 ,000 or one month
 imprisonment in default of payment, and (2) attempting to export
-restricted goods (summons 32/15) to a fine of $1 ,000 or one month
+restricted goods (summons 32/15) to a fine of $1,000 or one month
 imprisonment in default of payment, and (3) possession of sea
 cucumber during the closed season (summons 33/2015) to be
 convicted and discharged.
@@ -94,7 +97,7 @@ In his affidavit, Mr. Lutui refers to the matters that Magistrate Mafi
 took into account in sentencing Liu and Tian. He says that Magistrate
 Mafi imposed the sentences upon Liu and Tian in open Court and
 that the written Court Decision was subsequently issued. It appears
-that he .is referring to the official record of the charges and the
+that he is referring to the official record of the charges and the
 sentences issued by the Court. The written Court Decision in the
 case of Liu contained an error in that the summonses numbers stated
 at the top of the document were wrong and corresponded to the
@@ -110,16 +113,17 @@ reasons for his decisions on sentence were not typed up.
 [8]
 The article (translated into English) reads as follows:
 Questionable whether a Court Order should look like this
-A Decision of a Magistrate is published in tHe Kele'a this week about a trial
+A Decision of a Magistrate is published in the Kele'a this week about a trial
 of two Asians on the 2ih of January this year, after they were found to be
 in possession of sea cucumber at the Fua'amotu, Airport over the past
 weeks. These two Asians were Fe Kaifeng Tian and Meilin Liu, both from
 China. However, in this trial, both accused were found guilty, including Fe
 Kaifeng Tian. He was convicted on 3 criminal summons which were: 1.
-Summons Number 29/2015 -Attempting to export prohibited goods. 2.
+Summons Number 29/2015- Attempting to export prohibited goods. 2.
 Summons Number 32/2015 -
 You exported restricted goods, and 3.
-Summons Number 33/2015 - PQssession of sea cucumber during the
+Summons Number 33/2015 -
+P~session of sea cucumber during the
 closed season.
 Fe Kaifeng Tian's Decision
 In a decision handed down by Magistrates Salesi Mafi to the accused, he
@@ -132,7 +136,7 @@ IN THE SUPREME COURT OF TONGA
 CIVIL JURISDICTION
 NUKU'ALOFA TONGA
 CV 14 of 2015
-For the 2nd summons, Salesi Mafi imposed, a fine of $1,000 to be paid
+For the 2nd summons, Salesi Mafi imposed, a fine of $1 ,000 to be paid
 immediately, or one month imprisonment in default. The sandalwood is to
 be given to the Bailiff division on the Ministry of Justice to be auctioned off.
 For the last summons, he "convicted and discharged" the accused and
@@ -143,9 +147,9 @@ Did the
 prosecution or counsel for the two accused make submission to that
 effect, which is the reason for the discharge.
 Those matters are not shown on the court order which contains the
-Government ofT onga and Magistrate's Court stamps.
+Government of Tonga and Magistrate's Court stamps.
 Meilin Liu Decision Suspicious
-The decision of Magistrate Sale~ Mafi's in relation to Meilin Liu is
+The decision of Magistrate S~esi Mafi's in relation to Meilin Liu is
 suspicious in this way. In the court order shown above, it shows that the
 case number is Cr No. 29, 32, 33/2015.
 It looks suspicious because the core of the order is not the same with the
@@ -159,15 +163,15 @@ Which is a summons for
 5
 
 IN THE SUPREME COURT OF TONGA
-CIVIL JURISDICTION
+CIVIL JUR~ISDICTION
 NUKU'ALOFA TONGA
-CV 14 of 2015
+CV 14 of ;2015
 In relation to the second summons, it shows on the decision that the
-accused (Meilin) is convicted and discharged and the sea cucumber
-seized is to be destroyed. The sea cucumber refers to the sea cucumber
+accused (Meilin) is convicted and discharged and the sea cucUimber
+seized is to be destroyed. The sea cucumber refers to the sea cucUimber
 that was found on the two Asians that were accused.
-However, it shows on Magistrate Salesi Mafi's decision in relation to Meilin
-Liu's, that he gave his final decision on the 2ih of January this year as
+However, it shows on Magistrate Salesi Mafi's decision in relation to 1\lleilin
+Liu's, that he gave his final decision on the 2ih of January this ye·ar as
 well. The question is why is the summons number different from the
 case number that is shown above in his court order?
 In accordance with reliable information that the Kele'a has received, there
@@ -180,8 +184,8 @@ Cabinet?"
 [9]
 The written Court Decisions were reproduced in the article
 underneath which were written the words "This was the order of
-Magistrate Salesi Mafi. It is questioned whether this is the correct
-procedure in entering an order of the Court where no details are
+Magiistrate Salesi Mafi. It is questioned whether this is the correct
+proc~edure in entering an order of the Court where no details are
 given."
 6
 
@@ -201,7 +205,7 @@ Edwards, William Edwards and 'Aholotu Palu to release
 the two Accused because they were friends of the former
 Prime Minister, Lord Tu'ivakano.
 [11.2]
-Magistrate Salesi Ma?t- had been influenced by Clive
+Magistrate Salesi Ma-~ had been influenced by Clive
 Edwards, William Edwards and 'Aholotu Palu to convict
 and discharge the two Accused on some of the charges
 against them.
@@ -226,8 +230,8 @@ the Tongan judiciary as a whole.
 The article created a real risk of undermining the public
 confidence in the due administration of justice by
 Magistrate Mafi, the Magistrate's Court and the Tongan
-judiciary as a whole .
-..
+judiciary as a whole.
+"'
 [12] In his affidavit, the first respondent, Mr. 'Ofa Vatikani, acknowledges
 that he is the Editor of the Kele'a and responsible for its editorial
 content. He wrote the article and published it because he considered
@@ -254,13 +258,14 @@ article before it was published.
 [14] Both Mr. Vatikani and Ms. Pohiva deny that the article was written
 with malice or to abuse the authority of Magistrate Mafi, the
 Magistrate's Court or the Tongan judiciary. They also say that they
-do not accept the Attorney-Gene~l's ana1lysis of the content of the
+do not accept the Attorney-Gen~al 's analysis of the content of the
 article or its claimed effect. However, if the Court were to hold that
 the article "went too far" and amounted to a contempt of Court then
 they wish to tender an apology.
 THE LAW
 9
 
+. .
 IN THE SUPREME COURT OF TONGA
 CIVIL JURISDICTION
 NUKU'ALOFA TONGA
@@ -268,20 +273,20 @@ CV 14 of 2015
 [15]
 The relevant law has been set out in some detail by the Court of
 Appeal in Namoa v Attorney Genera/1 and more recently by Scott
-CJ in Attorney-General v Tapue/uelu. 2 I consider that the law is well
+CJ in Attorney-General v Tapueluelu? I consider that the law is well
 settled and for present purpose the relevant principles are as set out
 below.
 [16]
 Any act done or writing published calculated to bring a Court or a
 Judge into contempt or to lower his authority is a contempt of
-Court.3 The purpose of this form of contempt is to protect the public
+Court. 3 The purpose of this form of contempt is to protect the public
 (not the Court or Judge) from the mischief that will occur if the
 authority of the Court is undermined or impaired.
 [17]
 Anyone is free to criticise the decisions of the Court or the conduct
 of any Judge, even if the criticism is outspoken, mistaken or
 wrongheaded, provided that it is not likely to undermine the public
--..
+""'
 confidence in the administration of justice. In many cases the good
 sense of the community can be relied upon as sufficient safeguard
 against a scandalous disparagement of a Court or Judge.4
@@ -289,8 +294,8 @@ against a scandalous disparagement of a Court or Judge.4
 proved beyond reasonable doubt is the publication of material that is
 1 [2000] Tonga LR 70.
 2 CV 52 of 2013 30 August 2013.
-3 R v Gray [1900} 2 QB 36.
-4 Gallagher v Durack (1983) 152 CLR 238.
+3 R v Gray [1900] 2 QB 36.
+4 Gallagher v Durack ( 1983) 152 CLR 238.
 10
 
 IN THE SUPREME COURT OF TONGA
@@ -300,55 +305,54 @@ CV 14 of 2015
 calculated, in the sense of likely, to bring a Court or a Judge into
 contempt or lower their authority in the eyes of the community. There
 is no requirement that it be proved that they were in fact so
-undermined. 5
+undermined.5
 [19] In reaching its conclusion the Court must take into account the whole
 of the material and the context in which the material is published.6 In
 this regard, Dr. Harrison took issue with the view expressed by Ward
 CJ in his judgment in the Supreme Court in Attorney-General v
-Namoa7 (referred to by Scott CJ in Tapueluelu8 ) that the level of
+Namoa7 (referred to by Scott CJ in Tapue/ue/u8 ) that the level of
 criticism likely to undermine public confidence in the administration of
 justice is lower in a small community with few judges and a relatively
-undeveloped press and media.
-Dr. Harrison argued that this was
+undeveloped press and media. Dr. Harrison argued that this was
 illogical and unsupported by empirical evidence. He went so far as to
 suggest that a less stringent standard should be applied than in a
-'
+...
 larger community where higher journalistic standards can be
 expected to prevail.
 [20] I place no reliance upon Ward CJ's words. I proceed on the basis
 that regardless of the characteristics of the community to which Ward
 CJ referred the legal test is the same. It must be proved beyond a
 5 Scott CJ in Attorney-General v Tapueluelu at 19.
-6 Namoa v Attorney-General at 81 .
+6 Namoa v Attorney-General at 81.
 7 [2000] Tonga LR 59, 64,65
 8 At paragraph 10.
 11
 
 IN THE SUPREME COURT OF TONGA
 CIVIL JURISDICTION
-NUKU'ALOFA TONGA
+NUKU' ~~LOFA TONGA
 CV 14 of 2015
-reasonable doubt that the words are likely to bring a Court or a Judge
-into contempt or lower their authority in the eyes of the community. In
+reasonable doubt that the words are likely to bring a Court or a1 Judge
+into contempt or lower their authority in the eyes of the commurnity. In
 a case such as this, it will be necessary to prove to the required
 standard that a publication has a wide circulation in the area where it
 is claimed confidence is impaired. There is no dispute that the Kele'a
 has a wide circulation in Tonga.
-[21] It is well established that an allegation that a Judge is partial or
+[21] It is well established that an allegation that a Judge is patrtial or
 biased is calculated to bring that Judge into contempt.
 Such
-allegations are serious because they undermine confidence in the
+all ~egations are serious because they undermine confidence in the
 basic function of a Judge9 Dr. Harrison submitted that it was the law
 in Tonga that the falsity of the particular imputation that was being
 made against a Judge is an element of the offence of contempt by
 scandalising the Court.
-Falsity, he said, had to be proved beyond
+Falsity, he said, had to be proved !beyond
 reasonable doubt.
 He relied upon the judgment of Ward CJ in
-~
-Attorney-General v Namoa10 where the Judge said that "untrue
-allegations of bias or impropriety will amount to a serious contempt'.
-These words were quoted by Scott CJ in Tapue/uelu. 11
+"
+Attorney-Genera/ v Namoa10 where the Judge said that "untrue
+al/'egations of bias or impropriety will amount to a serious contempf'.
+These words were quoted by Scott CJ in Tapue/ue/u. 11
 [22] I do not accept Dr. Harrison's submission. A requirement to prove
 that an imputation made against a Judge is false is inconsistent with
 9 R v Editor of the New Statesman, ex p DPP (1928) 44 TLR 301.
@@ -361,8 +365,8 @@ CIVIL JURISDICTION
 NUKU'ALOFA TONGA
 CV 14 of 2015
 the principal objective of this category of contempt. The law seeks to
-prot~~ct the interests of the public not sit and try the conduct of the
-Jud~)e. Furthermore, the judgment of Ward CJ was appealed to the
+protect the interests of the public not sit and try the conduct of the
+Judge. Furthermore, the judgment of Ward CJ was appealed to the
 Court of Appeal.
 I find no support in that Court's analysis for a
 requirement that falsity be proved. Whilst Scott CJ did quote the
@@ -371,10 +375,10 @@ requirement to prove falsity. At paragraph [19] Scott CJ said:
 Once publication of contemptuous words has been proven it only remains
 for it to be proved that the words carried a real risk that confidence in the
 Courts would be undermined.
-Did the article constitute a contempt by scandalising the co1urt?
+Did the article constitute a contempt by scandalising the court?
 [23] Dr. Harrison argued that apart from the last paragraph of the article
-its tlhrust and effect was to criticise the Magistrate's Court process
--.
+its thrust and effect was to criticise the Magistrate's Court process
+"
 due to the absence or inadequacy of reasons for the sentencing
 decisions in respect of Liu and Tian.
 He acknowledged that the
@@ -382,40 +386,37 @@ article might contain the implication that Liu and Tian were dealt with
 overly leniently. He said that this could not even remotely be said to
 amount to scandalising the Court.
 [24] As to the last paragraph of the article, he noted that it queried
-whether "high authorities in Government" had communicated wilth the
+whether "high authorities in Government" had communicated with the
 "Ministry of Justice" to "release" the defendants. He submitted that
 13
 
--
-IN THE SUPREME COURT OF TONGA
+IN THE SiUPREME COURT OF TONGA
 CIVIL JURISDICTION
-NUKU'ALOFA TONGA
-CV 14 o1f 2015
+NUKU'AILOFA TONGA
+CV 14 o'f 2015
 what was written did not carry implications that there was any form of
 communication to the Magistrate, that the Magistrate had been
 influenced by those said to have communicated with the Ministry of
 Justice or that the Magistrate was not impartial. Taken as a whole, it
-cou ld not be said, he argued, that the article impaired public
+coUIId not be said, he argued, that the article impaired public
 confidence in the integrity or impartiality of the Courts or the
-Ma!~istrate and that this was a case where the good sense of the
-community was sufficient safeguard so that intervention of the Court
+Ma!gistrate and that this was a case where the good sense of the
+connmunity was sufficient safeguard so that intervention of the Court
 was not necessary.
 [25] Whilst acknowledging the need to read the article as a whole Dr.
 Harrison, in his analysis, does not do that.
 He reads the final
 paragraph disjunctively from the rest of the article and his literal
 interpretation of the final paragraph does not reflect how the words
-would be understood in the conte~ of the article as a whole. In my
-view, the article was, when read as a whole and in context, likely to
-bring the Magistrate's Court and Magistrate Mafi into contempt and
+would be understood in the cont~t of the article as a whole. In my
+view, the article was, when read as a whole and in context, lil<ely to
+bring the Magistrate's Court and Magistrate Mafi into contemiPt and
 lower their authority in the eyes of the community.
-[26]
-ThE~ article states that the Magistrate did not give reasons for his
+[26] ThE3 article states that the Magistrate did not give reasons 1for his
 decision "for the discharge" and that there was an error as the case
 numbers shown on the Court record were not the same as on the
 14
 
-..
 IN THE SUPREME COURT OF TONGA
 CIVIL JURISDICTION
 NUKU'ALOFA TONGA
@@ -423,17 +424,16 @@ CV 14 of 2015
 summonses "given to Meilin Liu". Even if incorrect those comments
 would not amount to a contempt of Court.
 [27] However, that is not all that the article says. The article highlights the
-fact of the discharge of Liu and Tian on some of the charges.
-It
-states that the decision of Magistrate Mafi was "questionable"
+fact of the discharge of Liu and Tian on some of the charges. It
+states that the decision of Magistrate Mafi was "questionable!!
 because he did not "give any explanation or reasons and the basis of
-the discharge" and goes on and asks "Did the prosecution or counsel
+the discharge!! and goes on and asks "Did the prosecution or counsel
 for the two accused make submissions to that effect, which is the
 reason for the discharge".
-[28] There follows a heading "Meilin Liu Decision Suspicious". In relation
+[28] There follows a heading "Meilin Liu Decision Suspicious~~. In relation
 to the error in the Court record, the article does not state that the
-record is incorrect rather it states tbat the decision of the Magistrate is
-"suspicious". The word "suspicious" is used two more times in the
+record is incorrect rather it states tqat the decision of the Magistrate is
+"suspicious~~. The word "suspicious, is used two more times in the
 article when describing the decision.
 [29] The reader is to understand that the Magistrate has given a decision
 to discharge Liu and Tian on some charges without reasons, that it is
@@ -442,26 +442,26 @@ accordance with submissions of the prosecution or defense counsel
 15
 
 IN THE SUPREME COURT OF TONGA
-CIVIL JUIRISDICTION
+CIVIL JURISDICTION
 NUKU'ALOFA TONGA
 CV 14 of 2015
-and that there is an irregularity in the Court record such th;at the
+and that there is an irregularity in the Court record such that the
 decision is "suspicious".
 [30] The article then asks; "The question is why is the summons number
 different from the case number that is shown above in his court
 order?
 This is in bold for emphasis.
 The last paragraph, that
-immediately follows, is clearly intended to provide the answer lto this
+immediately follows, is clearly intended to provide the answer to this
 question as well as an explanation for what has been set out in the
 rest of the article.
 [31] The reader would understand from the last paragraph that the
 explanation for the "questionable" court order and the "suspicious"
 decision of Magistrate Mafi were communications from high
-authorities to the Ministry of Justi~e to release Liu and Tian. That
+authorities to the Ministry of Just,ice to release Liu and Tian. That
 would have the effect, in my view, to lead members of the community
-to conclude that Magistrate Mafi was influenced to dischar£Je the
-def1endants, that he is not impartial and that the Magistrate Court is
+to conclude that Magistrate Mafi was influenced to discharge the
+defendants, that he is not impartial and that the Magistrate Court is
 not an independent institution, but one that is subject to influence
 from people in high authority.
 [32] Contrary to Dr. Harrison's submissions, I do not believe a reader
@@ -471,27 +471,27 @@ would distinguish between a communication made to the Ministry of
 IN THE SUPREME COURT OF TONGA
 CIVIL JURISDICTION
 NUKU'ALOFA TONGA
-CV 14 o·f 2015
+CV 14 of 2015
 Justice and a communication made to the Courts. I do not consider
-tha1t it matters either that there is no express statement in the article
+that it matters either that there is no express statement in the article
 that there was communication direct with the Magistrate or that the
-Ma!gistrate was in fact influenced. These are matters that are dearly
+Magistrate was in fact influenced. These are matters that are clearly
 implied.
 [33] Dr. Harrison also argued that this was a case where the good sense
-of the community can safely be relied upon as a sufficient safe~guard
-so as not to warrant the Court's intervention. 12 I do not accept that
+of the community can safely be relied upon as a sufficient safeguard
+so as not to warrant the Court,s intervention.12 I do not accept that
 submission. The article was unbalanced, in some respects factually
 incorrect and pointed.
 It offered little opportunity for the reader to
 exercise sound and prudent judgement of the situation presented.
-[34] For those reasons I am satisfied.J;?eyond reasonable doubt that the
+[34] For those reasons I am satisfie~ beyond reasonable doubt that the
 article scandalised the Court.
 [35] For completeness, I note that Dr. Harrison pursued an argument that
 the applicant had not proved beyond reasonable doubt "that the
 statements made in the article falsely imputed bias or improper
-motives to the Magistrate". For reasons I have already given, that is
+motives to the Magistrate,. For reasons I have already given, that is
 not something that the applicant was required to prove.
-12 Gallagher v Durack [1983] HCA 2 referred to in Namoa v Attorney·General [2000) Tonga LR 56, 78.
+12 Gallagher v Durack [1983) HCA 2 referred to in Namoa v Attorney-General [2000) Tonga LR 56, 78.
 17
 
 IN THE SUPREME COURT OF TONGA
@@ -504,5 +504,4 @@ I am satisfied beyond reasonable doubt that the charges against the
 respondents have been proved. I find them guilty of the offence of
 contempt of Court.
 [37] I will hear Counsel as to penalty and costs.
-NUKU'ALOFA: 24 June 2015.
 18

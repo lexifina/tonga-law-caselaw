@@ -3,7 +3,7 @@
 - Court: supreme-court-criminal
 - Decided: 2018-08-29
 - Details: Ruling Discharging Accused
-- Source: <https://www.ago.gov.to/cms/judgements/supreme-court-criminal/category/142-cr-2018.html?download=1619:rex-v-maati-voni-lino-–-supreme-court-of-tonga-cr-131-17-29-aug-18-cato-j-unreported>
+- Source: <https://www.ago.gov.to/cms/judgements/supreme-court-criminal/category/142-cr-2018.html?download=1618:rex-v-maati-voni-lino-–-supreme-court-of-tonga-cr-131-17-29-aug-18-cato-j-unreported>
 
 ---
 

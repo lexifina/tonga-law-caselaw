@@ -10,4 +10,4 @@ Left out: the Supreme Court family division (divorce, adoption, custody) and eve
 opening names a sexual offence, a child or young person, or a family matter; scans with no text layer (no OCR); judgments
 whose title gives no full decision day.
 
-Private repository. Companion to https://github.com/lexifina/tonga-law.
+Companion to https://github.com/lexifina/tonga-law.
